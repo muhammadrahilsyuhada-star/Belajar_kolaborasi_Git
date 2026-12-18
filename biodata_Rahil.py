@@ -3,7 +3,7 @@ print("Program Biodata Sederhana Dengan Python")
 print("=======================================")
 
 nama = "Muhammad Rahil Syuhada"
-hobi = "Oprek Brawl stars" 
+hobi = "Belajar kehidupan" 
 alamat = "Ds, Tanjunganom, Rt04/Rw02, Rowosari, Kendal, Jawa tengah"
 kota = "Kendal"
 
